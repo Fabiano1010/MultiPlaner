@@ -28,7 +28,7 @@
             </div>
             <div class="cell-footer">
                 @if (CanAdd) {
-                    <button type="button" class="action-button add-event-ongrid-btn"
+                    <button type="button" class="add-event-ongrid-btn"
                             title="Add event on @date.ToString("dd.MM.yyyy")"
                             aria-label="Add event on @date.ToString("dd.MM.yyyy")"
                             @onclick="() => OnAddEventOnDay.InvokeAsync(date)"

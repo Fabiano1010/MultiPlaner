@@ -277,22 +277,49 @@
     display: flex;
 }
 
-.add-event-ongrid-btn {
-    height: 1.5rem;
-    width: 1.5rem;
-    padding: 0.2rem;
-    cursor: pointer;
-    opacity: 0;
-    transition: opacity 0.15s ease;
-}
-
-.add-event-ongrid-btn img {
-    width: 1.5rem;
-}
 
 .calendar-cell:hover .add-event-ongrid-btn,
 .add-event-ongrid-btn:focus-visible {
     opacity: 1;
+}
+.add-event-ongrid-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    transition: 0.25s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    border: none;
+    outline: none;
+    background: none;
+}
+
+.add-event-ongrid-btn:hover {
+    background-color: color-mix(in srgb, var(--accent) 40%, white);
+    transform: translateY(-2px);
+    filter: drop-shadow(0px 5px 5px var(--border));
+    color: var(--accent-text);
+}
+
+.add-event-ongrid-btn:active {
+    background-color: color-mix(in srgb, var(--accent) 40%, white);
+    filter: drop-shadow(0px 2px 6px var(--border));
+    scale: 0.9;
+    transition-duration: 0.08s;
+    color: var(--surface-text);
+}
+
+.add-event-ongrid-btn img {
+    width: 25px;
+    height: 25px;
+    transition: 0.25s ease-in-out;
+    filter: var(--icon-filter, brightness(0));
+}
+
+.add-event-ongrid-btn:hover .add-event-ongrid-btn img {
+    filter: var(--accent-icon-filter, brightness(0) invert(1));
 }
 
 @media (hover: none) {

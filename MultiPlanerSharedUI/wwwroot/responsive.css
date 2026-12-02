@@ -18,7 +18,7 @@
 @media (max-width: 768px), (orientation: landscape) and (max-width: 1100px) and (max-height: 600px) and (pointer: coarse) {
     :root {
         --mobile-page-padding: clamp(0.75rem, 3vw, 1rem);
-        --mobile-touch-target: 44px;
+        --mobile-touch-target: 34px;
         --mobile-nav-height: 3.5rem;
     }
 
@@ -814,4 +814,44 @@
     }
 
     .rooms-container-dashboard > :nth-child(n + 2) { display: none; }
+}
+@media (max-width: 768px) {
+    .header{
+        flex-wrap: wrap;
+    }
+
+    .calendar-data {
+        order: 1;
+    }
+    .date-controls-div{
+        order: 2;
+    }
+    .action-buttons{
+        order: 3;
+    }
+    
+}
+@media (hover: none) or (max-width: 768px) {
+    .add-event-ongrid-btn {
+        min-width: 20px;
+        min-height: 20px;
+        height: 20px;
+        width: 20px;
+        padding: 0.1rem;
+        opacity: 0.4;
+    }
+
+    .add-event-ongrid-btn img {
+        width: 0.9rem;
+    }
+    .events-control-date{
+        font-size: 16px;
+        width: auto;
+    }
+    .events-button-name{
+        font-size: var(--font-size-small);
+    }
+    .events-controls-div{
+        flex-wrap: nowrap;
+    }
 }
